@@ -1,0 +1,13 @@
+# Large media / recordings (use external storage instead of git)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
